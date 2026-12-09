@@ -1,0 +1,1705 @@
+fileFormatVersion: 2
+guid: 34c5ee4ccd973ce4a90639f7ec411eaf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6995905011776065849
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_0
+  - first:
+      213: -2921184085477692960
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_1
+  - first:
+      213: -7170775302832639895
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_2
+  - first:
+      213: 4157913741140199223
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_3
+  - first:
+      213: -2844782503774899924
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_4
+  - first:
+      213: -342090905718842286
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_5
+  - first:
+      213: 4539625024953870021
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_6
+  - first:
+      213: 3994008189643358318
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_7
+  - first:
+      213: 5351960951149528158
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_8
+  - first:
+      213: 3519924412626118734
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_9
+  - first:
+      213: -3073063074031301201
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_10
+  - first:
+      213: 1382427111537441651
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_11
+  - first:
+      213: 4569374320801919023
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_12
+  - first:
+      213: 3698391445201158391
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_13
+  - first:
+      213: -7365884553391663018
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_14
+  - first:
+      213: -2434132287531721081
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_15
+  - first:
+      213: -7215121708013375715
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_16
+  - first:
+      213: 2143573858845160713
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_17
+  - first:
+      213: -2425784316650184813
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_18
+  - first:
+      213: 2502301383517385651
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_19
+  - first:
+      213: -270857955008872208
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_20
+  - first:
+      213: -4080285822695206271
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_21
+  - first:
+      213: -7111167656763324662
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_22
+  - first:
+      213: -8600397073776906846
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_23
+  - first:
+      213: -6712742808300413499
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_24
+  - first:
+      213: 2481426513328904920
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_25
+  - first:
+      213: 7670941725771265146
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_26
+  - first:
+      213: -752617208123364153
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_27
+  - first:
+      213: -8825889448075813943
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_28
+  - first:
+      213: -4234224645914824482
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_29
+  - first:
+      213: -2955429650389653233
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_30
+  - first:
+      213: -5480252690359753435
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_31
+  - first:
+      213: 2507844454428830386
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_32
+  - first:
+      213: 7992549624228942832
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_33
+  - first:
+      213: -814572072896244110
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_34
+  - first:
+      213: 1628511453431208329
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_35
+  - first:
+      213: -1545303545397535146
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_36
+  - first:
+      213: -6094324850376251323
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_37
+  - first:
+      213: -7018523262995749245
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_38
+  - first:
+      213: -6086110776069748670
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_39
+  - first:
+      213: -273735411437023739
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_40
+  - first:
+      213: -4104541503356719442
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_41
+  - first:
+      213: -4746864688103229313
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_42
+  - first:
+      213: 702061166564358695
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_43
+  - first:
+      213: 8251632843898652282
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_44
+  - first:
+      213: 4645246932262397277
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_45
+  - first:
+      213: 4786653879717940309
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_46
+  - first:
+      213: 2714925808243390487
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_47
+  - first:
+      213: -6443384618072657722
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_48
+  - first:
+      213: -1828189329964319047
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_49
+  - first:
+      213: -8725737392924872068
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_50
+  - first:
+      213: -3273657349165668626
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_51
+  - first:
+      213: 4597833153329627003
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_52
+  - first:
+      213: 8615032119406746156
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_53
+  - first:
+      213: -6001405417096956377
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_54
+  - first:
+      213: 519782609960676583
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_55
+  - first:
+      213: -2627068820206768172
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_56
+  - first:
+      213: -4360009013082489254
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_57
+  - first:
+      213: 1100214275629433860
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_58
+  - first:
+      213: 8760808531492985769
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_59
+  - first:
+      213: -3030451084593417375
+    second: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueTwinBeeFront
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 345
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9319945da82761160800000000000000
+      internalID: 6995905011776065849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 288
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9e3952d8ed577d0800000000000000
+      internalID: -2921184085477692960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 295
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960348ebad94c7c90800000000000000
+      internalID: -7170775302832639895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 288
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737806b9480e3b930800000000000000
+      internalID: 4157913741140199223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_4
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 294
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c213047926d4588d0800000000000000
+      internalID: -2844782503774899924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 312
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c9cbb3226a04bf0800000000000000
+      internalID: -342090905718842286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee60
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 311
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c669d188ecfffe30800000000000000
+      internalID: 4539625024953870021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 279
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6081bd89419d6730800000000000000
+      internalID: 3994008189643358318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 281
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e548701112cf54a40800000000000000
+      internalID: 5351960951149528158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_9
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 281
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e482eca9a9849d030800000000000000
+      internalID: 3519924412626118734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 277
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad8efb7a694a55d0800000000000000
+      internalID: -3073063074031301201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 279
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bfe0f222e5f2310800000000000000
+      internalID: 1382427111537441651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_12
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 278
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20b0353cbda96f30800000000000000
+      internalID: 4569374320801919023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_13
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 288
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f00f8bac63535330800000000000000
+      internalID: 3698391445201158391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 288
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6589d8a560f17c990800000000000000
+      internalID: -7365884553391663018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 238
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78edc51c499383ed0800000000000000
+      internalID: -2434132287531721081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 242
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f27aea80dbedb90800000000000000
+      internalID: -7215121708013375715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_17
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 241
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905774641118fbd10800000000000000
+      internalID: 2143573858845160713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 239
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f1a503402e55ed0800000000000000
+      internalID: -2425784316650184813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_19
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 239
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3b58db9d5f9b220800000000000000
+      internalID: 2502301383517385651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_20
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 236
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f08b1fff18bd3cf0800000000000000
+      internalID: -270857955008872208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 193
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182903c99a9ef57c0800000000000000
+      internalID: -4080285822695206271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 194
+        width: 84
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07006851be005d90800000000000000
+      internalID: -7111167656763324662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_23
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 202
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ade732ad6045a880800000000000000
+      internalID: -8600397073776906846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 190
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd12b24bfb87d2a0800000000000000
+      internalID: -6712742808300413499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 192
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da9437444ccf6220800000000000000
+      internalID: 2481426513328904920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_26
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 191
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7471517bd8a47a60800000000000000
+      internalID: 7670941725771265146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 193
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cce5f103aa2e85f0800000000000000
+      internalID: -752617208123364153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_28
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 193
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb929cfe44248580800000000000000
+      internalID: -8825889448075813943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_29
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 192
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0fa015e130d35c0800000000000000
+      internalID: -4234224645914824482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f092ed934643cf6d0800000000000000
+      internalID: -2955429650389653233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_31
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 153
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5256ab7b63b32f3b0800000000000000
+      internalID: -5480252690359753435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_32
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 151
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bae9228e37adc220800000000000000
+      internalID: 2507844454428830386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_33
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 151
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f319d1798d3bee60800000000000000
+      internalID: 7992549624228942832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_34
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 152
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276d017f30f02b4f0800000000000000
+      internalID: -814572072896244110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_35
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 100
+        width: 91
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9891c66e982a99610800000000000000
+      internalID: 1628511453431208329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 143
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e9d62ec9afd8ae0800000000000000
+      internalID: -1545303545397535146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_37
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 142
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548ec7376db9c6ba0800000000000000
+      internalID: -6094324850376251323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 142
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386a25d2742399e90800000000000000
+      internalID: -7018523262995749245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 115
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2488fa8ae7ac98ba0800000000000000
+      internalID: -6086110776069748670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 113
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ec9d6f71f733cf0800000000000000
+      internalID: -273735411437023739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_41
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 112
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae239edf3db907c0800000000000000
+      internalID: -4104541503356719442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 113
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78f2c457bfbf1eb0800000000000000
+      internalID: -4746864688103229313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_43
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 113
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a3aab49e83eb900800000000000000
+      internalID: 702061166564358695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 72
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76868d3a50b38270800000000000000
+      internalID: 8251632843898652282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_45
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 75
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55297b297b377040800000000000000
+      internalID: 4645246932262397277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 72
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c4553c75c9d6240800000000000000
+      internalID: 4786653879717940309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_47
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 73
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71833e763aa5da520800000000000000
+      internalID: 2714925808243390487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_48
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 74
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0309014df7496a0800000000000000
+      internalID: -6443384618072657722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_49
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 17
+        width: 255
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be31559d77f0a6e0800000000000000
+      internalID: -1828189329964319047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_50
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 32
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72be537214f7e680800000000000000
+      internalID: -8725737392924872068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_51
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 34
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee622aa4cf1a192d0800000000000000
+      internalID: -3273657349165668626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_52
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 9
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ff9b084e8cecf30800000000000000
+      internalID: 4597833153329627003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_53
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 8
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ad1d5711ebe8770800000000000000
+      internalID: 8615032119406746156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 8
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726b4d8e199b6bca0800000000000000
+      internalID: -6001405417096956377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 8
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eca123a783a63700800000000000000
+      internalID: 519782609960676583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_56
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 8
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df221ba3d6ca8bd0800000000000000
+      internalID: -2627068820206768172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_57
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 8
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e77b527e22e73c0800000000000000
+      internalID: -4360009013082489254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_58
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 7
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404c4b3fd0fb44f00800000000000000
+      internalID: 1100214275629433860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 9
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abd9d051f4a49970800000000000000
+      internalID: 8760808531492985769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_60
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 11
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163bc996bcca1f5d0800000000000000
+      internalID: -3030451084593417375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c4e3df593d86b6045a1ee23429a1b278
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueTwinBee30: -342090905718842286
+      BlueTwinBee60: 4539625024953870021
+      BlueTwinBeeFront: 6995905011776065849
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_1: -2921184085477692960
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_10: -3073063074031301201
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_11: 1382427111537441651
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_12: 4569374320801919023
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_13: 3698391445201158391
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_14: -7365884553391663018
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_15: -2434132287531721081
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_16: -7215121708013375715
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_17: 2143573858845160713
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_18: -2425784316650184813
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_19: 2502301383517385651
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_2: -7170775302832639895
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_20: -270857955008872208
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_21: -4080285822695206271
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_22: -7111167656763324662
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_23: -8600397073776906846
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_24: -6712742808300413499
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_25: 2481426513328904920
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_26: 7670941725771265146
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_27: -752617208123364153
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_28: -8825889448075813943
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_29: -4234224645914824482
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_3: 4157913741140199223
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_30: -2955429650389653233
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_31: -5480252690359753435
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_32: 2507844454428830386
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_33: 7992549624228942832
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_34: -814572072896244110
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_35: 1628511453431208329
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_36: -1545303545397535146
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_37: -6094324850376251323
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_38: -7018523262995749245
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_39: -6086110776069748670
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_4: -2844782503774899924
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_40: -273735411437023739
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_41: -4104541503356719442
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_42: -4746864688103229313
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_43: 702061166564358695
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_44: 8251632843898652282
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_45: 4645246932262397277
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_46: 4786653879717940309
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_47: 2714925808243390487
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_48: -6443384618072657722
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_49: -1828189329964319047
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_50: -8725737392924872068
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_51: -3273657349165668626
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_52: 4597833153329627003
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_53: 8615032119406746156
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_54: -6001405417096956377
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_55: 519782609960676583
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_56: -2627068820206768172
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_57: -4360009013082489254
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_58: 1100214275629433860
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_59: 8760808531492985769
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_60: -3030451084593417375
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_7: 3994008189643358318
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_8: 5351960951149528158
+      SNES_-_Popn_TwinBee_-_Playable_Characters_-_Twinbee_1_9: 3519924412626118734
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
