@@ -5,20 +5,29 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float speed = -10f;
     [SerializeField] private float lifeTime = 10f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private EnemyShot projectile;
+    [SerializeField] private Transform shotPoint;
+    [SerializeField, Min(0.1f)] private float shotInterval = 1.5f;
+
+    private void Start()
     {
         Destroy(gameObject, lifeTime);
+        InvokeRepeating(nameof(Shot), shotInterval, shotInterval);
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        transform.position += Vector3.up * Time.deltaTime * speed;
+        transform.position += Vector3.up * speed * Time.deltaTime;
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void Shot()
     {
-        Destroy(gameObject);
+        Instantiate(projectile, shotPoint.position, Quaternion.identity);
+    }
+
+    private void OnTriggerEnter2D(Collider2D otro)
+    {
+        if (otro.GetComponentInParent<Shot>() != null)
+            Destroy(gameObject);
     }
 }

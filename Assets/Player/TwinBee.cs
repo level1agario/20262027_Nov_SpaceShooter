@@ -47,8 +47,7 @@ public class TwinBee : MonoBehaviour
         {
             mustShot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-        }
-        //transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
+        }  
     }
 
     private void FixedUpdate()

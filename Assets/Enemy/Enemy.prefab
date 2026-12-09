@@ -32,6 +32,37 @@ Transform:
   - {fileID: 3241106555362186638}
   m_Father: {fileID: 1139134242851540335}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4272309969959529298
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4326734182600390794}
+  m_Layer: 0
+  m_Name: ShotPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4326734182600390794
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4272309969959529298}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.018, y: -0.642, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 1139134242851540335}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4701569328665977919
 GameObject:
   m_ObjectHideFlags: 0
@@ -113,8 +144,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7992549624228942832, guid: 34c5ee4ccd973ce4a90639f7ec411eaf, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 36a23c4fd82b72c4d942dad08e406d64, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -133,8 +164,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1139134242851540335}
-  - component: {fileID: 731630002385214610}
   - component: {fileID: 5330780125582864034}
+  - component: {fileID: 409005022113108167}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -156,10 +187,28 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5949404285117236641}
+  - {fileID: 4326734182600390794}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!70 &731630002385214610
-CapsuleCollider2D:
+--- !u!114 &5330780125582864034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7859902866177575552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f606d9329a433f4bad5d7379080d467, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  speed: -3
+  lifeTime: 10
+  projectile: {fileID: 3136937847760433825, guid: a767259164fb3204fabc160b103cd3bb, type: 3}
+  shotPoint: {fileID: 4326734182600390794}
+  shotInterval: 1.5
+--- !u!60 &409005022113108167
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -193,19 +242,35 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.5, y: 1}
-  m_Direction: 0
---- !u!114 &5330780125582864034
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7859902866177575552}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9f606d9329a433f4bad5d7379080d467, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  speed: -3
-  lifeTime: 10
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.36669475, y: 0.32386556}
+      - {x: 0.20944865, y: 0.47455123}
+      - {x: -0.0033589052, y: 0.57342327}
+      - {x: -0.4009588, y: 0.2999243}
+      - {x: -0.51265776, y: 0.35888597}
+      - {x: -0.6014814, y: 0.5391818}
+      - {x: -0.6554759, y: 0.4736017}
+      - {x: -0.5829279, y: 0.057083607}
+      - {x: -0.4463724, y: -0.03287521}
+      - {x: -0.27541023, y: -0.16747282}
+      - {x: -0.16411825, y: -0.28604054}
+      - {x: -0.016700657, y: -0.6209201}
+      - {x: 0.03021288, y: -0.56717813}
+      - {x: 0.054737307, y: -0.39533454}
+      - {x: 0.11009641, y: -0.2417926}
+      - {x: 0.24460568, y: -0.21868324}
+      - {x: 0.41964927, y: -0.066096276}
+      - {x: 0.54377794, y: 0.059360504}
+      - {x: 0.6164759, y: 0.31124994}
+      - {x: 0.6050928, y: 0.45680732}
+  m_UseDelaunayMesh: 1
