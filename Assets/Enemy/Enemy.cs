@@ -9,6 +9,10 @@ public class Enemy : MonoBehaviour
     [SerializeField] private Transform shotPoint;
     [SerializeField, Min(0.1f)] private float shotInterval = 1.5f;
 
+    [SerializeField] private Coin coinPrefab;
+
+    private bool defeated;
+
     private void Start()
     {
         Destroy(gameObject, lifeTime);
@@ -25,9 +29,13 @@ public class Enemy : MonoBehaviour
         Instantiate(projectile, shotPoint.position, Quaternion.identity);
     }
 
-    private void OnTriggerEnter2D(Collider2D otro)
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        if (otro.GetComponentInParent<Shot>() != null)
-            Destroy(gameObject);
+        if (defeated || other.GetComponentInParent<Shot>() == null)
+            return;
+
+        defeated = true;
+        Instantiate(coinPrefab, transform.position, Quaternion.identity);
+        Destroy(gameObject);
     }
 }

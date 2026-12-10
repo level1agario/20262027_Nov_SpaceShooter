@@ -207,6 +207,7 @@ MonoBehaviour:
   projectile: {fileID: 3136937847760433825, guid: a767259164fb3204fabc160b103cd3bb, type: 3}
   shotPoint: {fileID: 4326734182600390794}
   shotInterval: 1.5
+  coinPrefab: {fileID: 2887678213077146985, guid: 9f2fa42b82c4a4c48afa0e01f5c4a121, type: 3}
 --- !u!60 &409005022113108167
 PolygonCollider2D:
   m_ObjectHideFlags: 0

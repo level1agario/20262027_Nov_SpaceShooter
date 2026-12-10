@@ -16,9 +16,13 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
 
+    [SerializeField] private Camera gameplayCamera;
+
+    private CapsuleCollider2D playerCollider;
+
     private void Awake()
     {
-        
+        playerCollider = GetComponent<CapsuleCollider2D>();
     }
 
     private void OnEnable()
@@ -52,7 +56,30 @@ public class TwinBee : MonoBehaviour
 
     private void FixedUpdate()
     {
-        transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
+        Vector3 position = transform.position;
+        Vector3 nextPosition =
+            position + (Vector3)(rawMovement * 10f) * Time.fixedDeltaTime;
+
+        float depth = gameplayCamera.WorldToViewportPoint(position).z;
+        Vector3 bottomLeft = gameplayCamera.ViewportToWorldPoint(
+            new Vector3(0f, 0f, depth));
+        Vector3 topRight = gameplayCamera.ViewportToWorldPoint(
+            new Vector3(1f, 1f, depth));
+
+        Bounds bounds = playerCollider.bounds;
+        Vector3 centerOffset = bounds.center - position;
+
+        nextPosition.x = Mathf.Clamp(
+            nextPosition.x,
+            bottomLeft.x + bounds.extents.x - centerOffset.x,
+            topRight.x - bounds.extents.x - centerOffset.x);
+
+        nextPosition.y = Mathf.Clamp(
+            nextPosition.y,
+            bottomLeft.y + bounds.extents.y - centerOffset.y,
+            topRight.y - bounds.extents.y - centerOffset.y);
+
+        transform.position = nextPosition;
     }
 
     private void OnDisable()
