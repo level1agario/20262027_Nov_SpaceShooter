@@ -25,30 +25,9 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
-                },
-                {
-                    "name": "Bomb",
-                    "type": "Button",
-                    "id": "eae4a0b9-da62-4692-a85d-38f170c4e773",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
                 }
             ],
             "bindings": [
-                {
-                    "name": "",
-                    "id": "5cb93a67-daef-4845-aa0c-ef899d5f4e2d",
-                    "path": "<HID::USB Gamepad >/stick",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
                 {
                     "name": "2D Vector",
                     "id": "5667cfc1-c6d3-4460-bcb0-ad036beb65ba",
@@ -106,45 +85,12 @@
                 },
                 {
                     "name": "",
-                    "id": "25b10c31-ae8f-4786-9c38-d7bbc2a6e41d",
-                    "path": "<HID::USB Gamepad >/button2",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Shot",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "493f1464-0fce-4040-8c06-a5e59335edb8",
                     "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "Shot",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "adab58fe-2dc2-4040-befb-9d4331c5ae0a",
-                    "path": "<HID::USB Gamepad >/trigger",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Bomb",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "8586e680-3885-489e-9c65-ddedf9273038",
-                    "path": "<Keyboard>/space",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Bomb",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

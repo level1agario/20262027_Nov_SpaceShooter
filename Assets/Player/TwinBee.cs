@@ -14,7 +14,6 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference move;
     [Space()]
     [SerializeField] InputActionReference shot;
-    [SerializeField] InputActionReference bomb;
 
     [SerializeField] private Camera gameplayCamera;
 
@@ -29,7 +28,6 @@ public class TwinBee : MonoBehaviour
     {
         move.action.Enable();
         shot.action.Enable();
-        bomb.action.Enable();
 
         move.action.started += OnMove;
         move.action.performed += OnMove;
@@ -37,11 +35,6 @@ public class TwinBee : MonoBehaviour
 
         shot.action.started += OnShot;
     }
-
-    void Start()
-    {
-        
-    } 
 
     void Update()
     {
@@ -85,7 +78,6 @@ public class TwinBee : MonoBehaviour
     {
         move.action.Disable();
         shot.action.Disable();
-        bomb.action.Disable();
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
