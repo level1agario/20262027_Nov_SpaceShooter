@@ -35,6 +35,7 @@ public class Enemy : MonoBehaviour
             return;
 
         defeated = true;
+        GameAudio.PlayEnemyDestroyed();
         Instantiate(coinPrefab, transform.position, Quaternion.identity);
         Destroy(gameObject);
     }

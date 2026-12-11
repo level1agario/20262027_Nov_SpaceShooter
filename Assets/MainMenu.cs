@@ -13,6 +13,7 @@ public sealed class MainMenu : MonoBehaviour
             return;
 
         playButton.interactable = false;
+        GameAudio.PlayMenuClick();
         SceneManager.LoadSceneAsync(gameScene, LoadSceneMode.Single);
     }
 }

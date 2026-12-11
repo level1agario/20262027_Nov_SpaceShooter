@@ -13,7 +13,7 @@ public static class CoinWallet
             PlayerPrefs.DeleteKey("GoldShipEquipped");
             PlayerPrefs.Save();
         }
-#endif
+    #endif
 
     //DEBUG: Desbloquear todas las naves
     #if UNITY_EDITOR
@@ -26,6 +26,15 @@ public static class CoinWallet
             PlayerPrefs.SetInt(GetOwnershipKey(ShipSkin.Diamond), 1);
 
             SetEquippedSkin(equippedSkin);
+        }
+    #endif
+
+    //DEBUG: Resetear el balance a 0 monedas
+    #if UNITY_EDITOR
+        public static void ResetBalanceForTesting()
+        {
+            PlayerPrefs.SetInt(BalanceKey, 0);
+            PlayerPrefs.Save();
         }
     #endif
 

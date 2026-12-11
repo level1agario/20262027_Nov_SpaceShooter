@@ -15,8 +15,10 @@ public sealed class Coin : MonoBehaviour
         if (wallet == null)
             return;
 
+        GameAudio.PlayCoinPickup();
         collected = true;
         wallet.AddCoins(PickupValue);
+        
         Destroy(gameObject);
     }
 }

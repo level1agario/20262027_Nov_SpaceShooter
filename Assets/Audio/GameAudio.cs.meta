@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 1d5c47d307f197643bdc14ce28683667
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicSource: {instanceID: 0}
+  - effectsSource: {instanceID: 0}
+  - playerShot: {instanceID: 0}
+  - coinPickup: {instanceID: 0}
+  - menuClick: {instanceID: 0}
+  - purchase: {instanceID: 0}
+  - purchaseDenied: {instanceID: 0}
+  - equipToggle: {instanceID: 0}
+  - damageSource: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

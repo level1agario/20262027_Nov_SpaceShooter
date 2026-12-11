@@ -12,7 +12,7 @@ public sealed class ShopMenu : MonoBehaviour
         {
             CoinWallet.ResetShipPurchasesForTesting();
         }
-#endif
+    #endif
 
     //DEBUG: Desbloquear todas las naves
     #if UNITY_EDITOR
@@ -20,6 +20,15 @@ public sealed class ShopMenu : MonoBehaviour
         private void UnlockAllShipsForTesting()
         {
             CoinWallet.UnlockAllShipsForTesting();
+        }
+    #endif
+
+    //DEBUG: Resetear el balance a 0 monedas
+    #if UNITY_EDITOR
+        [ContextMenu("Reset Coin Balance (Testing)")]
+        private void ResetBalanceForTesting()
+        {
+            CoinWallet.ResetBalanceForTesting();
         }
     #endif
 
@@ -38,6 +47,7 @@ public sealed class ShopMenu : MonoBehaviour
 
     public void OpenShop()
     {
+        GameAudio.PlayMenuClick();
         mainMenuPanel.SetActive(false);
         shopPanel.SetActive(true);
         Refresh();
@@ -46,6 +56,7 @@ public sealed class ShopMenu : MonoBehaviour
 
     public void CloseShop()
     {
+        GameAudio.PlayMenuClick();
         shopPanel.SetActive(false);
         mainMenuPanel.SetActive(true);
         SelectButton(shopButton);
